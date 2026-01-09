@@ -31,3 +31,17 @@ dotnet run --project ParkingLot.App/ParkingLot.App.csproj
 ```
 
 This seeds a sample parking lot, issues one ticket, and prints the result.
+
+## Run the Minimal API
+
+```bash
+dotnet run --project ParkingLot.Api/ParkingLot.Api.csproj
+```
+
+Example request:
+
+```bash
+curl -X POST http://localhost:5000/tickets \
+  -H "Content-Type: application/json" \
+  -d '{"gateId":1,"registrationNumber":"KA-01-HH-1234","vehicleType":"CAR"}'
+```
