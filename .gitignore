@@ -1,0 +1,10 @@
+# Build artifacts
+bin/
+obj/
+
+# IDE
+.vs/
+.idea/
+
+# OS
+.DS_Store
