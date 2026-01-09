@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParkingLot", "ParkingLot\Pa
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParkingLot.Tests", "ParkingLot.Tests\ParkingLot.Tests.csproj", "{BC262303-1526-47A8-9506-77963A7D2F90}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParkingLot.App", "ParkingLot.App\ParkingLot.App.csproj", "{0E50FD30-7317-45C1-BAE7-F5F9735374FA}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -41,6 +43,18 @@ Global
 		{BC262303-1526-47A8-9506-77963A7D2F90}.Release|x64.Build.0 = Release|Any CPU
 		{BC262303-1526-47A8-9506-77963A7D2F90}.Release|x86.ActiveCfg = Release|Any CPU
 		{BC262303-1526-47A8-9506-77963A7D2F90}.Release|x86.Build.0 = Release|Any CPU
+		{0E50FD30-7317-45C1-BAE7-F5F9735374FA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E50FD30-7317-45C1-BAE7-F5F9735374FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E50FD30-7317-45C1-BAE7-F5F9735374FA}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{0E50FD30-7317-45C1-BAE7-F5F9735374FA}.Debug|x64.Build.0 = Debug|Any CPU
+		{0E50FD30-7317-45C1-BAE7-F5F9735374FA}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{0E50FD30-7317-45C1-BAE7-F5F9735374FA}.Debug|x86.Build.0 = Debug|Any CPU
+		{0E50FD30-7317-45C1-BAE7-F5F9735374FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E50FD30-7317-45C1-BAE7-F5F9735374FA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0E50FD30-7317-45C1-BAE7-F5F9735374FA}.Release|x64.ActiveCfg = Release|Any CPU
+		{0E50FD30-7317-45C1-BAE7-F5F9735374FA}.Release|x64.Build.0 = Release|Any CPU
+		{0E50FD30-7317-45C1-BAE7-F5F9735374FA}.Release|x86.ActiveCfg = Release|Any CPU
+		{0E50FD30-7317-45C1-BAE7-F5F9735374FA}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
